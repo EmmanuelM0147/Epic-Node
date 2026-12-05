@@ -226,6 +226,8 @@ a:hover {
 .sidebar-highlights svg {
   flex-shrink: 0;
   margin-top: 2px;
+  overflow: visible;
+  display: block;
 }
 
 .sidebar-highlights h3,

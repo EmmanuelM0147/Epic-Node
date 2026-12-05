@@ -1,6 +1,6 @@
 {
   "profileUrl": "https://www.linkedin.com/in/okeowoemmanuelm/",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-05",
   "headline": "AI Engineer | LLM Apps, RAG & Agents | Lead Backend (TypeScript, Node.js, Python, PostgreSQL)",
   "linkedinHeadline": "AI Engineer | LLM Apps, RAG & Agents | Lead Backend (TypeScript, Node.js, Python, PostgreSQL)",
   "aboutTagline": "Software Engineer specializing in AI and Data Systems",
@@ -54,7 +54,7 @@
       "Applied AI: RAG pipelines, agentic apps with LangChain/LangGraph, vector search with Qdrant/Pinecone",
       "Core Tech Stack: TypeScript, Python, Node.js, NestJS, PostgreSQL, React, and AWS",
       "Leadership: engineering lifecycle, architecture reviews, budgeting, and C-level planning",
-      "Continuous Growth: ATF AI School, LLM Zoomcamp, 3MTT AI/ML (NITDA), IAENG membership, and applied AI programs"
+      "Continuous Growth: ATF AI School, AI Dev Tools Zoomcamp, LLM Zoomcamp, 3MTT AI/ML (NITDA), IAENG membership, and applied AI programs"
     ]
   },
   "experience": [
@@ -158,6 +158,14 @@
     }
   ],
   "certifications": [
+    {
+      "name": "AI Dev Tools Zoomcamp",
+      "issuer": "DataTalksClub",
+      "date": "Nov 2026",
+      "url": "https://certificate.datatalks.club/ai-dev-tools/2026/b91b6af6201e7e2db9c31a79d33120402e5688ef.pdf",
+      "credentialId": "B91B6A",
+      "featured": true
+    },
     {
       "name": "ATF AI School: Certificate of Completion",
       "issuer": "African Technology Forum",
